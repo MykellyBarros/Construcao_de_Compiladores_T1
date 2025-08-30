@@ -1,0 +1,9 @@
+{
+  "id": 1
+  "name": "Notebook Dell Inspiron 15",
+  "price": 219.23,
+  "tags": [ "Toner", "4532" ],
+  "stock": {
+    "shopping iguatemi": 3
+  }
+}

@@ -1,0 +1,4 @@
+{
+  id: 1,
+  "name": "Produto sem aspas na chave"
+}

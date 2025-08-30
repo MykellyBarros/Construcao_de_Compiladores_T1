@@ -1,0 +1,6 @@
+# Arquivos gerados
+*.class
+Yylex.java
+Yylex.class
+*~
+.DS_Store

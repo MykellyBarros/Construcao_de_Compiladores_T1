@@ -1,0 +1,5 @@
+{
+  "id": 1,
+  "name": "Cabo HDMI",
+  "price": 49.90
+}

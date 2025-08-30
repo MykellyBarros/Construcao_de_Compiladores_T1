@@ -1,0 +1,5 @@
+{
+  "produto": "Mouse",
+  "estoque": 15,
+  "tags": [ "acessorio", "usb" ]
+}
